@@ -8,7 +8,7 @@
 * [Licencia](https://github.com/adri7bara/LTAW-Practicas/wiki#licencia)
 
 ## Currículum
-### Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamientos de Fernando Alonso. [EL PLAN](https://www.youtube.com/watch?v=m0vNvKVDS7U)
+Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamientos de Fernando Alonso: [EL PLAN](https://www.youtube.com/watch?v=m0vNvKVDS7U)
 ## Equipo
 ## Enlaces de interés
 ## Autor
