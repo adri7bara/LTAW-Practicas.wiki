@@ -1,7 +1,7 @@
 ![](https://github.com/adri7bara/LTAW-Practicas/raw/main/P0/wiki/portadaltaw.png)
 
 # Índice
-* Currículum
+* [Currículum](https://github.com/adri7bara/LTAW-Practicas/wiki#curr%C3%ADculum)
 * Equipo
 * Enlaces de interés
 * Autor
