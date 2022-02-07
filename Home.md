@@ -4,7 +4,7 @@
 * [Currículum](https://github.com/adri7bara/LTAW-Practicas/wiki#curr%C3%ADculum)
 * [Equipo](https://github.com/adri7bara/LTAW-Practicas/wiki#equipo)
 * [Enlaces de interés](https://github.com/adri7bara/LTAW-Practicas/wiki#enlaces-de-inter%C3%A9s)
-* Autor
+* [Autor](https://github.com/adri7bara/LTAW-Practicas/wiki#autor)
 * Licencia
 
 ## Currículum
