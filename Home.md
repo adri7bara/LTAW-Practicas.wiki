@@ -1,3 +1,12 @@
+![](https://github.com/adri7bara/LTAW-Practicas/raw/main/P0/wiki/portadaltaw.png)
+
+# Índice
+* Currículum
+* Equipo
+* Enlaces de interés
+* Autor
+* Licencia
+--------------------------------------------------------------------------------------------------------------------------------------------
 La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
