@@ -6,6 +6,13 @@
 * Enlaces de interés
 * Autor
 * Licencia
+
+## Currículum
+
+## Equipo
+
+## Enlaces de interés
+
 --------------------------------------------------------------------------------------------------------------------------------------------
 La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
