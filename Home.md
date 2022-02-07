@@ -12,6 +12,7 @@ Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamie
 ## Equipo
 ## Enlaces de interés
 ## Autor
+[Adrián Barahona](https://github.com/adri7bara)
 ## Licencia
 
 
