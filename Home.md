@@ -2,7 +2,7 @@
 
 # Índice
 * [Currículum](https://github.com/adri7bara/LTAW-Practicas/wiki#curr%C3%ADculum)
-* Equipo
+* [Equipo](https://github.com/adri7bara/LTAW-Practicas/wiki#equipo)
 * Enlaces de interés
 * Autor
 * Licencia
