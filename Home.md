@@ -3,6 +3,7 @@
 # Índice
 * [Currículum](https://github.com/adri7bara/LTAW-Practicas/wiki#curr%C3%ADculum)
 * [Equipo](https://github.com/adri7bara/LTAW-Practicas/wiki#equipo)
+
 * [Enlaces de interés](https://github.com/adri7bara/LTAW-Practicas/wiki#enlaces-de-inter%C3%A9s)
 * [Autor](https://github.com/adri7bara/LTAW-Practicas/wiki#autor)
 * [Licencia](https://github.com/adri7bara/LTAW-Practicas/wiki#licencia)
@@ -11,6 +12,30 @@
 Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamientos de Fernando Alonso: [EL PLAN](https://www.youtube.com/watch?v=m0vNvKVDS7U)
 ## Equipo
 ![](https://github.com/adri7bara/LTAW-Practicas/raw/main/P0/wiki/pc.jpeg)
+    <table>
+        <tr>
+            <th>Sistema operativo</th>
+            <th>Fecha aparición</th>
+            <th>características SO</th>
+            <th>Versión más usada</th>
+        </tr>
+        <tr>
+            <td>95, 98, ME, NT, VISTA, 7, 8...</td>
+            <td>Noviembre 1985</td>
+            <td>Mayor comodidad cliente</td>
+            <td>Windows 7</td>
+        </tr>
+        <tr>
+            <td>Trollface</td>
+            <td>....</td>
+            <td>Eres un troll</td>
+        </tr>
+        <tr>
+            <td>Ecce</td>
+            <td>Homo</td>
+            <td>Genialidad artística</td>
+        </tr>
+    </table>
 ## Enlaces de interés
 ## Autor
 [Adrián Barahona](https://github.com/adri7bara)
