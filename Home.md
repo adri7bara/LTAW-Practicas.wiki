@@ -10,7 +10,7 @@
 ## Currículum
 Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamientos de Fernando Alonso: [EL PLAN](https://www.youtube.com/watch?v=m0vNvKVDS7U)
 ## Equipo
-![](https://github.com/adri7bara/LTAW-Practicas/raw/main/P0/wiki/pc.jpeg =50px)
+![](https://github.com/adri7bara/LTAW-Practicas/raw/main/P0/wiki/pc.jpeg)
 ## Enlaces de interés
 ## Autor
 [Adrián Barahona](https://github.com/adri7bara)
