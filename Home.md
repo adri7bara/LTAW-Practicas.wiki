@@ -27,10 +27,9 @@ Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamie
         </tr>
     </table>
 ## Enlaces de interés
-<ul>
-        <li>[Fernando Alonso](https://es.wikipedia.org/wiki/Fernando_Alonso)</li>
-        <li>[URJC](https://www.urjc.es/)</li>
-</ul>
+* [Fernando Alonso](https://es.wikipedia.org/wiki/Fernando_Alonso)
+* [URJC](https://www.urjc.es/)
+
 ## Autor
 [Adrián Barahona](https://github.com/adri7bara)
 ## Licencia
