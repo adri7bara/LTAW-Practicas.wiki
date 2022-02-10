@@ -15,25 +15,15 @@ Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamie
     <table>
         <tr>
             <th>Sistema operativo</th>
-            <th>Fecha aparición</th>
-            <th>características SO</th>
-            <th>Versión más usada</th>
+            <th>Procesador</th>
+            <th>Memoria</th>
+            <th>Gráficos</th>
         </tr>
         <tr>
-            <td>95, 98, ME, NT, VISTA, 7, 8...</td>
-            <td>Noviembre 1985</td>
-            <td>Mayor comodidad cliente</td>
-            <td>Windows 7</td>
-        </tr>
-        <tr>
-            <td>Trollface</td>
-            <td>....</td>
-            <td>Eres un troll</td>
-        </tr>
-        <tr>
-            <td>Ecce</td>
-            <td>Homo</td>
-            <td>Genialidad artística</td>
+            <td>MacOS Monterey</td>
+            <td>2,9 GHz Intel Core i5</td>
+            <td>8 GB </td>
+            <td>Intel Iris Graphics 550 1536 MB</td>
         </tr>
     </table>
 ## Enlaces de interés
