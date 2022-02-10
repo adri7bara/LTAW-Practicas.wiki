@@ -36,12 +36,3 @@ Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamie
 ![Licencia libre](https://github.com/adri7bara/LTAW-Practicas/raw/main/P0/wiki/attribution-share-alike-creative-commons-license.png)
 
 --------------------------------------------------------------------------------------------------------------------------------------------
-
-
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
-
-
-La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
-
-* Listas de items
-* Encabezados al menos a 2 niveles
