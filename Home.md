@@ -14,16 +14,16 @@ Soy Adrián y soy estudiante. Dejo por aquí un enlace a los mejores adelantamie
 ![](https://github.com/adri7bara/LTAW-Practicas/raw/main/P0/wiki/pc.jpeg)
     <table>
         <tr>
-            <th>Sistema operativo</th>
-            <th>Procesador</th>
-            <th>Memoria</th>
-            <th>Gráficos</th>
+            <th>**Sistema operativo**</th>
+            <th>**Procesador**</th>
+            <th>**Memoria**</th>
+            <th>**Gráficos**</th>
         </tr>
         <tr>
-            <td>MacOS Monterey</td>
-            <td>2,9 GHz Intel Core i5</td>
-            <td>8 GB </td>
-            <td>Intel Iris Graphics 550 1536 MB</td>
+            <td>_MacOS Monterey_</td>
+            <td>_2,9 GHz Intel Core i5_</td>
+            <td>_8 GB_</td>
+            <td>_Intel Iris Graphics 550 1536 MB_</td>
         </tr>
     </table>
 ## Enlaces de interés
@@ -47,18 +47,3 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 * Enlaces
 * Texto en negrita y en cursiva
 * Al menos una tabla
-
-
-* Carpeta wiki dentro de cada práctica
-* Las imágenes de la wiki se meten en la carpeta wiki
-
------------------------------------------------------
-Welcome to the LTAW-Practicas wiki!
-
-Prueba wiki... 
-
-**Este  texto se renderiza en negrita**
-
-**otro texto en negrita**
-
-![](https://github.com/adri7bara/LTAW-Practicas/raw/main/P0/Ejercicio2-img1.gif)
