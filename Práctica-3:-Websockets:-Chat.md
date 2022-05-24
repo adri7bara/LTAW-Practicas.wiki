@@ -9,6 +9,7 @@ Cada mensaje enviado por uno de los participantes será visible para el resto. E
 * /list: Devolverá el número de usuarios conectados
 * /hello: El servidor nos devolverá el saludo
 * /date: Nos devolverá la fecha
+
 Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/', lo interpretará como un comando y lo procesará (pero no lo enviará al resto de usuarios del chat). El resto de mensjaes que no sean comandos sí los re-enviará a los participantes del chat
 
 Debes hacer una documentación técnica y un manual de usuario, ambos en markdown en la wiki de la práctica P3. Si haces mejoras, índicalas explícitamente en la documentación
