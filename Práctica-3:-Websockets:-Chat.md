@@ -42,7 +42,9 @@ EL primer paso es instalar node, lo instalaremos npm i node al igual que algunas
 Para poder ejecutarlo utilizaremos el comando node server.js en nuestro terminal. Se quedará escuchando en el puerto 8000.
 Para poder ejecutar los diferentes clientes, en nuestro navegador escribiremos la url localhost:8000 y nos aparecerá la siguiente pagina principal que hemos descrito y visto antes:
 ![client](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/chat.png?raw=true)
-
+Podemos introducir nuevos mensajes. Si no se elige nombre de usuario antes de enviar mensajes, el usuario aparecerá con el nombre predeterminado 'Unknown'. Cuando se elija un nombre de usuario, se asignará ese nombre durante el uso del chat.
+A parte de los mensajes, podemos introducir los comandos /help (muestra la información de los comandos), /list (muestra el número de usuarios conectados), /hello (el server te saluda) y /date (se muestra la información actual de la fecha).
+![client](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/chat2.png?raw=true)
 
 
 
