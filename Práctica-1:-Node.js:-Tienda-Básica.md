@@ -39,7 +39,11 @@ Despues tenenemos la opción de comprar ropa para hombre o para mujer:
 ![tienda mujer](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/tiendamujer.png?raw=true)
 Ahora nos encontramos frente a 3 productos, seleccionando cada uno de ellos accedemos a su página individual y podemos observar una pequeña descripción del producto y su precio. También un botón de comprar (opción que no está implementada). Como ejemplo de ello, podemos observar la pagina individual del producto gorra:
 ![gorra](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/Captura%20de%20pantalla%202022-05-24%20a%20las%2017.53.57.png?raw=true)
+ 
+Una vez aquí podemos volver a nuestra página principal con el boton Home, situado en la parte superior izquierda. Opción disponible desde todas las páginas de la tienda.
 
+Además, si queremos acceder a un recurso o página que no se encuentra en nuestra tienda, el servidor nos responde con la siguiente página de error:
+![error page](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/Captura%20de%20pantalla%202022-05-24%20a%20las%2018.01.45.png?raw=true)
 
 
 
