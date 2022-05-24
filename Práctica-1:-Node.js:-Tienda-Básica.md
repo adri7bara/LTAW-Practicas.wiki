@@ -29,11 +29,14 @@ Este servidor escucha en el puerto 9090, como se especifica en la práctica, y s
 
 ## Front End
 Esta es la parte en la que el cliente se siente partícipe. Aquí el cliente interacciona con los diferentes elementos de nuestra tienda y el servidor le proporciona todos los recursos que el cliente le solicita.
-El front end está realizado con los archivos .html y .css vistos en nuestro repositorio. La pagina principal de nuestra tienda es la siguiente:
+El front end está realizado con los archivos .html y .css vistos en nuestro repositorio. La tienda es una tienda de ropa deportiva tanto para hombre como para mujer. La pagina principal de nuestra tienda es la siguiente:
 ![Pagina principal tienda](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/paginaprincipal.png?raw=true)
 
-## Back End
-
+## Manual de usuario
+Una vez descargado todo nuestro repositorio de la carpeta P1 tenemos que ejecutar el servidor. Para ello en nuestro terminal escribimos 'node tienda.js' y ejecutamos el comando. El servidor se queda escuchando en el puerto 9090. Después, en nuestro navegador, escribimos localhost:9090 y buscamos la página. De esta manera accederemos a la pagina principal de nuestra tienda, la cual hemos explicado anteriormente.
+Despues tenenemos la opción de comprar ropa para hombre o para mujer:
+![tienda hombre](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/tiendahombre.png?raw=true)
+![tienda mujer](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/tiendamujer.png?raw=true)
 
 
 
