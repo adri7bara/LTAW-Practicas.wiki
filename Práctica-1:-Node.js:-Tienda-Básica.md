@@ -18,7 +18,8 @@ Añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso s
 
 # Documentación 
 ## Repositorio
-
+A continuación podemos observar el repositorio de la carpeta P1:
+![repositorio p1](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/repositorio.png?raw=true)
 
 
 
