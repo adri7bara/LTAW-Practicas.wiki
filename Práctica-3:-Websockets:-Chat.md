@@ -40,8 +40,8 @@ La parte js del cliente, implementada en el archivo client.js es la siguiente:
 EL primer paso es instalar node, lo instalaremos npm i node al igual que algunas de sus dependencia npm i websocket npm i socket.io npm i express npm i color.
 
 Para poder ejecutarlo utilizaremos el comando node server.js en nuestro terminal. Se quedará escuchando en el puerto 8000.
-Para poder ejecutar los diferentes clientes, en nuestro navegador escribiremos la url localhost:8000 y nos aparecerá la siguiente pagina principal que hemos descrito y visto antes.
-
+Para poder ejecutar los diferentes clientes, en nuestro navegador escribiremos la url localhost:8000 y nos aparecerá la siguiente pagina principal que hemos descrito y visto antes:
+![client](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/client.png?raw=true)
 
 
 
