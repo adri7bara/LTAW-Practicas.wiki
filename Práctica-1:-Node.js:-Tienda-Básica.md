@@ -23,10 +23,16 @@ A continuación podemos observar el repositorio de la carpeta P1:
 En él se pueden observar todos los archivos necesarios para la ejecución de la practica (archivos .html, .css y .js)
 
 ## Back End
-El servidor debe ser capaz de servir los recursos que emplea el front end, estos son los archivos .html, .css, .js y las imágenes correspondientes.
+El servidor debe ser capaz de servir los recursos que emplea el front end, estos son los archivos .html, .css, .js y las imágenes correspondientes (dentro de la carpeta /imagenes).
+El servidor se encuentra implementado en el archivo tienda.js. Este archivo se ejecuta en nuestro terminal gracias al comando 'node tienda.js'.
+Este servidor escucha en el puerto 9090, como se especifica en la práctica, y sirve todos los archivos requeridos. por el cliente. Si el cliente requiere de un recurso incorrecto o que no se encuentra en la tienda, el servidor responderá con una pagina de error.
 
+## Front End
+Esta es la parte en la que el cliente se siente partícipe. Aquí el cliente interacciona con los diferentes elementos de nuestra tienda y el servidor le proporciona todos los recursos que el cliente le solicita.
+El front end está realizado con los archivos .html y .css vistos en nuestro repositorio. La pagina principal de nuestra tienda es la siguiente:
+![Pagina principal tienda](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/paginaprincipal.png?raw=true)
 
-
+## Back End
 
 
 
