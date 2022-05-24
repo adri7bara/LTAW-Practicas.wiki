@@ -20,6 +20,11 @@ Añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso s
 ## Repositorio
 A continuación podemos observar el repositorio de la carpeta P1:
 ![repositorio p1](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/repositorio.png?raw=true)
+En él se pueden observar todos los archivos necesarios para la ejecución de la practica (archivos .html, .css y .js)
+
+## Back End
+El servidor debe ser capaz de servir los recursos que emplea el front end, estos son los archivos .html, .css, .js y las imágenes correspondientes.
+
 
 
 
