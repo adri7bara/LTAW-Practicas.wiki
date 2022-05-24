@@ -45,7 +45,7 @@ Una vez aquí podemos volver a nuestra página principal con el boton Home, situ
 Además, si queremos acceder a un recurso o página que no se encuentra en nuestra tienda, el servidor nos responde con la siguiente página de error:
 ![error page](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/Captura%20de%20pantalla%202022-05-24%20a%20las%2018.01.45.png?raw=true)
 
-# Mejoras
+##  Mejoras
 
 Se ha realizado la mejora de añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso se generará una pagina html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
 
