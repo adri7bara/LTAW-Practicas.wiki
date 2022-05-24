@@ -45,7 +45,7 @@ Para poder ejecutar los diferentes clientes, en nuestro navegador escribiremos l
 Podemos introducir nuevos mensajes. Si no se elige nombre de usuario antes de enviar mensajes, el usuario aparecerá con el nombre predeterminado 'Unknown'. Cuando se elija un nombre de usuario, se asignará ese nombre durante el uso del chat.
 A parte de los mensajes, podemos introducir los comandos /help (muestra la información de los comandos), /list (muestra el número de usuarios conectados), /hello (el server te saluda) y /date (se muestra la información actual de la fecha).
 ![client](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/chat2.png?raw=true)
-# Mejoras
+##  Mejoras
 Como mejora se ha introducido el que los usuarios puedas elegir su propio nickname.
 
 
