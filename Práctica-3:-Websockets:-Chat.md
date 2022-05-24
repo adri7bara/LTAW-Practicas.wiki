@@ -32,7 +32,7 @@ Se procesa la entrada de texto del front end y se enviar a los distintos cliente
 En esta práctica dividimos el frontend en dos apartados. La parte de .html y .css y la .js del cliente.
 Gracias a la parte html y css obtenemos el siguiente diseño de chat:
 ![chat](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/chat.png?raw=true)
-La parte js del cliente, imoplementada en el archivo client.js es la siguiente:
+La parte js del cliente, implementada en el archivo client.js es la siguiente:
 ![client](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/client.png?raw=true)
 
 
