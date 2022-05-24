@@ -37,7 +37,8 @@ Una vez descargado todo nuestro repositorio de la carpeta P1 tenemos que ejecuta
 Despues tenenemos la opción de comprar ropa para hombre o para mujer:
 ![tienda hombre](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/tiendahombre.png?raw=true)
 ![tienda mujer](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/tiendamujer.png?raw=true)
-
+Ahora nos encontramos frente a 3 productos, seleccionando cada uno de ellos accedemos a su página individual y podemos observar una pequeña descripción del producto y su precio. También un botón de comprar (opción que no está implementada). Como ejemplo de ello, podemos observar la pagina individual del producto gorra:
+![gorra](https://github.com/adri7bara/LTAW-Practicas/blob/main/P1/wiki/Captura%20de%20pantalla%202022-05-24%20a%20las%2017.53.57.png?raw=true)
 
 
 
