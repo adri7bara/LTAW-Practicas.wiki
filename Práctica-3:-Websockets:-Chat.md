@@ -20,9 +20,12 @@ A continuación podemos observar el repositorio de la carpeta P3:
 ![repo p3](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/repop3.png?raw=true)
 En él observamos que se encuentra el servidor en el archivo server.js. Los demás archivos que no son servidor se encuentran en la carpeta public:
 ![repo public](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/public.png?raw=true)
-
+En esta carpeta se encuentran los archivos de la parte pública de cliente (client.js, client.html y client.css).
 
 ## Back End
+El servidor se encuentra implementado en el archivo server.js. Este servidor parte del ejemplo 09 obtenido de la sesión 9 de las clases de laboratorio, al que se le han ido añadiendo diferentes funciones y características nuevas.
+Se procesa la entrada de texto del front end y se enviar a los distintos clientes los distintos mensajes y recursos.
+![server](https://github.com/adri7bara/LTAW-Practicas/blob/main/P3/wiki/server.png?raw=true)
 
 
 ## Front End
