@@ -1,4 +1,4 @@
-## Enunciado (Especificaciones)
+# Enunciado (Especificaciones)
 
 Crear una aplicación web que sea una tienda on-line. Deberás crear tanto el servidor web (back-end) como la presentación al usuario (front-end). Debes hacer una documentación técnica y un manual de usuario, ambos en markdown en la wiki de la práctica P1. La documentación no tiene que ser muy extensa, pero debe permitir que otro ingeniero entieda la parte técnica del proyecto para poder modificarlo, así como su puesta en marcha y la realización de pruebas
 Si has incluido mejoras, indícalo explícitamente en la documentación
@@ -15,6 +15,9 @@ Puedes incluir las mejoras que quieras, tanto a nivel de front-end como de back-
 Una mejora que se propone es la siguiente:
 
 Añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso se generará una pagína html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal
+
+# Documentación 
+## Repositorio
 
 
 
